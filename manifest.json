@@ -1,0 +1,11 @@
+{
+	"id": "hide-behind",
+	"name": "Hide Behind",
+	"version": "0.0.2",
+	"minAppVersion": "1.0.0",
+	"description": "Hides all previous text, but can be highlighted with drag of cursor to make it visible",
+	"author": "Obsidian",
+	"authorUrl": "https://obsidian.md",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
